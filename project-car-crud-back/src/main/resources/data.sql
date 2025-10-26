@@ -1,0 +1,16 @@
+INSERT INTO cars (make, model, car_year, color, km) VALUES
+('Toyota', 'Corolla', 2020, 'Red', 12000),
+('Toyota', 'etis', 2020, 'Red', 12000),
+('Toyota', 'sw4', 2020, 'Red', 12000),
+('Toyota', 'hilux', 2020, 'Red', 12000),
+('Toyota', 'prius', 2020, 'Red', 12000),
+('Toyota', 'yaris', 2020, 'Red', 12000),
+('Honda', 'Civic', 2019, 'Blue', 15000),
+('Ford', 'Focus', 2018, 'Black', 9000),
+('Chevrolet', 'Cruze', 2021, 'White', 5000),
+('Volkswagen', 'Golf', 2020, 'Grey', 11000),
+('Nissan', 'Sentra', 2017, 'Blue', 20000),
+('Hyundai', 'Elantra', 2021, 'Red', 4000),
+('Kia', 'Cerato', 2019, 'Black', 13000),
+('Mazda', '3', 2018, 'White', 16000),
+('Subaru', 'Impreza', 2020, 'Grey', 10000);

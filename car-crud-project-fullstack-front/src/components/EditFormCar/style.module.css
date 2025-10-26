@@ -1,0 +1,17 @@
+.car-form {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  width: fit-content;
+  gap: 10px;
+  align-items: center;
+}
+
+* {
+  color: rgb(75, 79, 79);
+}

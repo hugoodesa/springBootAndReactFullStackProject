@@ -1,0 +1,12 @@
+.actions {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+}
+
+.table {
+  box-sizing: border-box;
+  padding: 1rem;
+}
